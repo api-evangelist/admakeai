@@ -1,0 +1,156 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://admakeai.com/pricing
+name: AdMakeAI API Plans
+sources:
+- https://admakeai.com/pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: Monthly/Yearly toggle with 'Save up to 30 %'; yearly prices not shown in text. Credits never roll
+  over question unanswered in text.
+plan_count: 8
+currency: USD
+plans:
+- name: Starter
+  price_text: $39 /month
+  price: 39
+  currency: USD
+  period: month
+  unit: plan
+  included_quota: 500 ad credits/month, 3 research projects, 5 competitors per project, 10 keywords per
+    project, email support
+  overage: Top-up packs
+- name: Professional
+  price_text: $79 /month
+  price: 79
+  currency: USD
+  period: month
+  unit: plan
+  included_quota: 1500 ad credits/month, 10 research projects, 10 competitors per project, 30 keywords
+    per project, priority email support
+  overage: Top-up packs
+- name: Business
+  price_text: $139 /month
+  price: 139
+  currency: USD
+  period: month
+  unit: plan
+  included_quota: 4000 ad credits/month, 50 research projects, 30 competitors per project, 100 keywords
+    per project, priority support
+  overage: Top-up packs
+- name: 200 Credits top-up
+  price_text: $19
+  price: 19
+  currency: USD
+  period: one-time
+  unit: 200 credits
+  included_quota: $0.095 / credit, never expires
+- name: 500 Credits top-up
+  price_text: $39
+  price: 39
+  currency: USD
+  period: one-time
+  unit: 500 credits
+  included_quota: $0.078 / credit, never expires
+- name: 1,500 Credits top-up
+  price_text: $99
+  price: 99
+  currency: USD
+  period: one-time
+  unit: 1500 credits
+  included_quota: $0.066 / credit, never expires
+- name: 4,000 Credits top-up
+  price_text: $199
+  price: 199
+  currency: USD
+  period: one-time
+  unit: 4000 credits
+  included_quota: $0.050 / credit, never expires
+- name: Free trial
+  price_text: 30 free credits
+  price: 30
+  period: none
+  unit: credits
+  included_quota: No card
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - hybrid
+  units:
+  - credit
+  plans:
+  - name: Starter
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Professional
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Business
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: 200 Credits top-up
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - credit
+    periods:
+    - one-time
+  - name: 500 Credits top-up
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - credit
+    periods:
+    - one-time
+  - name: 1,500 Credits top-up
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - credit
+    periods:
+    - one-time
+  - name: 4,000 Credits top-up
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - credit
+    periods:
+    - one-time
+  - name: Free trial
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - credit
+    periods:
+    - none
